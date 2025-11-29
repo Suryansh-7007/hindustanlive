@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "New Scientific Breakthrough Could Change Renewable Energy",
+    "category": "Science",
+    "image": "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92",
+    "published_at": "2025-11-28T09:32:00Z",
+    "summary": "Researchers announced a major scientific leap that may significantly increase solar efficiency worldwide."
+  },
+  
+  {
+    "id": 3,
+    "title": "Tech Giants Compete in AI Race With New Releases",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "published_at": "2025-11-28T07:10:00Z",
+    "summary": "Two major tech companies have released new AI-powered tools, sparking a new level of competition in the industry."
+  },
+  {
+    "id": 4,
+    "title": "Historic Sports Victory Sends Fans Into Celebration",
+    "category": "Sports",
+    "image": "https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf",
+    "published_at": "2025-11-28T06:45:00Z",
+    "summary": "Fans celebrated across the globe as the underdog team secured a stunning win in an international championship."
+  },
+  {
+    "id": 5,
+    "title": "Climate Report Warns of Accelerated Sea-Level Rise",
+    "category": "Environment",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "published_at": "2025-11-28T05:30:00Z",
+    "summary": "A new report reveals that coastal cities could face severe flooding risks sooner than previously estimated."
+  }
+]
